@@ -1,0 +1,339 @@
+/*
+  ============================================================
+  COLOURS — change the site's colour theme here, and only here.
+  ============================================================
+  Every page uses these named colours. Replace a value (for example
+  #0b5d3b) with any other colour code and save; the whole site updates.
+  Tip: search "colour picker" online to find colour codes.
+*/
+:root {
+  --brand: #0b5d3b;        /* main colour: header, buttons, headings */
+  --brand-dark: #07432a;   /* darker shade: links when hovered, footer */
+  --brand-light: #e8f3ed;  /* pale tint: card and box backgrounds */
+  --on-brand: #ffffff;     /* text shown on top of the main colour */
+  --background: #ffffff;   /* page background */
+  --text: #1c2420;         /* normal body text */
+  --text-muted: #4f5d56;   /* smaller, secondary text */
+  --border: #c9d8cf;       /* lines around cards and boxes */
+  --done: #d3ebdd;         /* background of a ticked checklist task */
+}
+
+/* ---------- Basic page set-up (no colours below this line are hard-coded) ---------- */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--background);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: var(--brand);
+}
+
+a:hover {
+  color: var(--brand-dark);
+}
+
+h1,
+h2,
+h3 {
+  color: var(--brand);
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 1.75rem;
+  margin: 0 0 0.75rem;
+}
+
+h2 {
+  font-size: 1.3rem;
+  margin: 2rem 0 0.75rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem;
+}
+
+/* Keeps text a comfortable reading width on big screens */
+.container {
+  width: 100%;
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+main {
+  flex: 1;
+  padding: 1.5rem 0 2.5rem;
+}
+
+.lead {
+  font-size: 1.15rem;
+}
+
+.muted {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+/* ---------- Header and menu ---------- */
+
+.site-header {
+  background: var(--brand);
+  color: var(--on-brand);
+  padding: 0.75rem 0;
+}
+
+.site-title {
+  display: block;
+  color: var(--on-brand);
+  font-weight: 700;
+  font-size: 1.15rem;
+  text-decoration: none;
+  margin-bottom: 0.5rem;
+}
+
+.site-title:hover {
+  color: var(--on-brand);
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap; /* lets the links wrap onto two lines on a phone */
+  gap: 0.5rem;
+}
+
+.site-nav a {
+  color: var(--on-brand);
+  text-decoration: none;
+  padding: 0.5rem 0.85rem;
+  border: 1px solid var(--on-brand);
+  border-radius: 999px;
+  font-size: 0.95rem;
+}
+
+.site-nav a:hover {
+  background: var(--brand-dark);
+  color: var(--on-brand);
+}
+
+.site-nav a.active {
+  background: var(--on-brand);
+  color: var(--brand);
+  font-weight: 600;
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  background: var(--brand-dark);
+  color: var(--on-brand);
+  padding: 1.25rem 0;
+  font-size: 0.9rem;
+}
+
+.site-footer p {
+  margin: 0.25rem 0;
+}
+
+.site-footer a {
+  color: var(--on-brand);
+}
+
+/* ---------- Cards (used for facts and changes) ---------- */
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+@media (min-width: 640px) {
+  .cards.two-col {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.card {
+  background: var(--brand-light);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 1rem 1.1rem;
+}
+
+.card p {
+  margin: 0.4rem 0;
+}
+
+.card .label {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 0;
+}
+
+.card .value {
+  color: var(--brand);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0.2rem 0 0.4rem;
+}
+
+.number {
+  display: inline-block;
+  min-width: 1.8rem;
+  height: 1.8rem;
+  line-height: 1.8rem;
+  text-align: center;
+  border-radius: 999px;
+  background: var(--brand);
+  color: var(--on-brand);
+  font-weight: 700;
+  margin-right: 0.5rem;
+}
+
+/* ---------- Source links ---------- */
+
+.source {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.sources-list {
+  font-size: 0.9rem;
+  padding-left: 1.2rem;
+}
+
+.sources-list li {
+  margin-bottom: 0.5rem;
+  word-break: break-word;
+}
+
+/* ---------- Form controls (Your dates page) ---------- */
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+select {
+  font-size: 1rem;
+  padding: 0.6rem 0.75rem;
+  border: 2px solid var(--brand);
+  border-radius: 0.5rem;
+  background: var(--background);
+  color: var(--text);
+  min-width: 14rem;
+  max-width: 100%;
+}
+
+.note {
+  border-left: 4px solid var(--brand);
+  background: var(--brand-light);
+  padding: 0.75rem 1rem;
+  margin: 1.5rem 0;
+  border-radius: 0 0.5rem 0.5rem 0;
+}
+
+.note p {
+  margin: 0.3rem 0;
+}
+
+/* ---------- Checklist ---------- */
+
+.progress {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--brand);
+  margin: 0.5rem 0 0.4rem;
+}
+
+.progress-bar {
+  height: 0.75rem;
+  background: var(--brand-light);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 1.25rem;
+}
+
+.progress-bar span {
+  display: block;
+  height: 100%;
+  background: var(--brand);
+}
+
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.checklist li {
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  margin-bottom: 0.75rem;
+  background: var(--background);
+}
+
+.checklist li.done {
+  background: var(--done);
+}
+
+.checklist label {
+  display: flex;
+  gap: 0.85rem;
+  align-items: flex-start;
+  padding: 0.85rem 1rem;
+  font-weight: normal;
+  cursor: pointer;
+  margin: 0;
+}
+
+.checklist input[type="checkbox"] {
+  width: 1.4rem;
+  height: 1.4rem;
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+  accent-color: var(--brand);
+}
+
+.checklist .task-title {
+  font-weight: 600;
+  display: block;
+}
+
+.button {
+  font-size: 1rem;
+  padding: 0.6rem 1.1rem;
+  border-radius: 0.5rem;
+  border: 2px solid var(--brand);
+  background: var(--background);
+  color: var(--brand);
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--brand);
+  color: var(--on-brand);
+}
