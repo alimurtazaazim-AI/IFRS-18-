@@ -3,19 +3,19 @@
   COLOURS — change the site's colour theme here, and only here.
   ============================================================
   Every page uses these named colours. Replace a value (for example
-  #0b5d3b) with any other colour code and save; the whole site updates.
+  #b3181f) with any other colour code and save; the whole site updates.
   Tip: search "colour picker" online to find colour codes.
 */
 :root {
-  --brand: #0b5d3b;        /* main colour: header, buttons, headings */
-  --brand-dark: #07432a;   /* darker shade: links when hovered, footer */
-  --brand-light: #e8f3ed;  /* pale tint: card and box backgrounds */
+  --brand: #b3181f;        /* main colour: header, buttons, headings */
+  --brand-dark: #7d0f14;   /* darker shade: links when hovered, footer */
+  --brand-light: #fceeee;  /* pale tint: card and box backgrounds */
   --on-brand: #ffffff;     /* text shown on top of the main colour */
   --background: #ffffff;   /* page background */
-  --text: #1c2420;         /* normal body text */
-  --text-muted: #4f5d56;   /* smaller, secondary text */
-  --border: #c9d8cf;       /* lines around cards and boxes */
-  --done: #d3ebdd;         /* background of a ticked checklist task */
+  --text: #271c1c;         /* normal body text */
+  --text-muted: #655152;   /* smaller, secondary text */
+  --border: #e5c8c9;       /* lines around cards and boxes */
+  --done: #f6d5d6;         /* background of a ticked checklist task */
 }
 
 /* ---------- Basic page set-up (no colours below this line are hard-coded) ---------- */
