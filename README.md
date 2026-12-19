@@ -45,17 +45,17 @@ All colours live in **one file**: [`app/globals.css`](app/globals.css), at the v
 
 | Name | Used for | Starting value |
 | --- | --- | --- |
-| `--brand` | Main colour: header, headings, buttons, links | `#b3181f` (red) |
-| `--brand-dark` | Darker shade: footer, link hover | `#7d0f14` |
-| `--brand-light` | Pale tint: card and note backgrounds | `#fceeee` |
+| `--brand` | Main colour: header, headings, buttons, links | `#800020` (burgundy) |
+| `--brand-dark` | Darker shade: footer, link hover | `#560016` |
+| `--brand-light` | Pale tint: card and note backgrounds | `#f9eef1` |
 | `--on-brand` | Text on top of the main colour | `#ffffff` (white) |
 | `--background` | Page background | `#ffffff` (white) |
-| `--text` | Normal body text | `#271c1c` |
-| `--text-muted` | Smaller, secondary text | `#655152` |
-| `--border` | Lines around cards | `#e5c8c9` |
-| `--done` | Background of a ticked checklist task | `#f6d5d6` |
+| `--text` | Normal body text | `#261b1e` |
+| `--text-muted` | Smaller, secondary text | `#645056` |
+| `--border` | Lines around cards | `#dfc6cd` |
+| `--done` | Background of a ticked checklist task | `#efd3da` |
 
-To change the theme, replace a colour code (for example `#b3181f`) with another one, save the
+To change the theme, replace a colour code (for example `#800020`) with another one, save the
 file, and the running site updates straight away. Keep text dark on light backgrounds (or the
 other way round) so it stays readable on a phone.
 
